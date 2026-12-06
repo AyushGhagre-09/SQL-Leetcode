@@ -95,14 +95,13 @@ SELECT name, salary, RANK() OVER (ORDER BY salary DESC) AS rnk FROM employees;
 
 ---
 
-## 👤 About
+## 👤 Author
 
-### **Ayush Ghagre**
-**Data Analyst | SQL • Python • Power BI • Excel**
+**Ayush Ghagre**  
+Data Analyst | Power BI · SQL · Python · Excel · Tableau
 
-**LinkedIn:** [linkedin.com/in/ayush-ghagre](https://www.linkedin.com/in/ayush-ghagre/)
-
-**GitHub:** [github.com/AyushGhagre-09](https://github.com/AyushGhagre-09)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat&logo=github)](https://github.com/)
 
 > *"The best way to learn SQL is to write SQL."*
 
