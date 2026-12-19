@@ -16,3 +16,18 @@ FROM (
 ) t
 WHERE num = prev1
   AND num = prev2;
+
+=====================================================================================================================
+WITH cte AS (
+    SELECT
+        id,
+        num,
+        id - ROW_NUMBER() OVER(
+            PARTITION BY num
+            ORDER BY id
+        ) AS grp
+    FROM Logs
+)
+
+SELECT DISTINCT num AS ConsecutiveNums
+FROM cte
